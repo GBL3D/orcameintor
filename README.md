@@ -1,63 +1,42 @@
 # Orçameintor Pro
 
-Gerador de orçamentos e propostas comerciais com cálculo de custos, BDI, margens, impostos, PDF e envio pelo WhatsApp.
+Aplicação web simples para criar orçamentos e propostas comerciais, calcular custos e compartilhar resultados.
 
-## Site
+**Site:** [https://gbl3d.github.io/orcameintor/](https://gbl3d.github.io/orcameintor/)
 
-[https://gbl3d.github.io/orcameintor/](https://gbl3d.github.io/orcameintor/)
+## Recursos
 
-## Funcionalidades
+- Itens de materiais e serviços, quantidade e custo unitário
+- Custos operacionais, mão de obra, logística e alimentação
+- Cálculo de complexidade, segurança, lucro e impostos
+- Painel com total, quantidade de itens e propostas salvas
+- Histórico local de até 20 propostas, com restauração e exclusão
+- Modelos rápidos para mão de obra, material, instalação e visita técnica
+- Tema claro e escuro, com preferência salva no navegador
+- Exportação de proposta para PDF e compartilhamento resumido no WhatsApp
+- Backup e restauração JSON
+- Logotipo opcional
+- Chave Pix configurável pela interface para apoio voluntário ao projeto
+- Layout responsivo e metadados SEO/Open Graph/JSON-LD
 
-- Cadastro de cliente e responsável
-- Materiais e serviços com quantidade e custo
-- Custos de equipe, mão de obra, deslocamento e alimentação
-- Complexidade, margem de segurança, lucro e impostos
-- Cálculo automático do valor total
-- Exportação de proposta em PDF
-- Compartilhamento resumido pelo WhatsApp
-- Backup e restauração em JSON
-- Salvamento automático no navegador
-- Inclusão de logotipo
-- Modo visual Lucro Restrito
-- Chave Pix configurável
-- Design responsivo
-- Metadados e dados estruturados para SEO
+## Uso
 
-## Como usar
+Abra o site, preencha os dados do cliente, adicione itens e informe custos e margens. Gere o PDF ou compartilhe o resumo via WhatsApp. O botão **Salvar no histórico** cria uma cópia local da proposta; o painel de histórico permite restaurar ou excluir uma cópia.
 
-1. Informe os dados do cliente e do responsável.
-2. Adicione os itens, quantidades e custos.
-3. Preencha logística, equipe, margens e impostos.
-4. Gere o PDF ou envie o resumo pelo WhatsApp.
-5. Use os backups para salvar ou restaurar o orçamento.
+## Privacidade e armazenamento
 
-## Configuração do Pix
+O rascunho, histórico, tema e chave Pix são guardados no `localStorage` do navegador. Não há servidor ou conta de usuário para sincronizar esses dados; eles não acompanham o usuário em outro dispositivo e podem ser apagados ao limpar os dados do navegador. Use **Salvar backup JSON** para manter uma cópia externa.
 
-Localize o elemento abaixo em `index.html` e substitua o texto pela chave Pix real:
+O modo Lucro Restrito esconde visualmente alguns campos na tela, mas não criptografa nem protege contra inspeção do navegador. Não use esse modo como controle de acesso.
 
-```html
-<span class="pix-value" id="pixKeyText">sua-chave-pix@exemplo.com</span>
-```
+## Pix de apoio
 
-## Publicação
+A área Pix é destinada a contribuições voluntárias para apoiar o desenvolvimento do projeto. Informe sua chave na própria página e use **Salvar chave Pix**; ela fica armazenada localmente no navegador. Não é necessário contribuir para usar o Orçameintor.
 
-O projeto pode ser publicado pelo GitHub Pages:
+## Publicação no GitHub Pages
 
-1. Abra **Settings** no repositório.
-2. Selecione **Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**.
-4. Selecione a branch `main` e a pasta `/ (root)`.
-5. Salve e aguarde a publicação.
-
-## Segurança
-
-Os dados são armazenados no `localStorage` deste navegador e não são enviados para um servidor por esta aplicação. O modo Lucro Restrito apenas oculta visualmente os campos sensíveis; não criptografa nem protege os dados contra inspeção do navegador.
+Em **Settings → Pages**, configure a publicação pela branch `main`, pasta `/ (root)`. O `index.html` é o ponto de entrada do site.
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
-- jsPDF
-- Google Fonts
-- GitHub Pages
+HTML, CSS e JavaScript sem etapa de build; jsPDF para geração de PDF; Google Fonts para tipografia.
