@@ -31,11 +31,7 @@ O modo Lucro Restrito esconde visualmente alguns campos na tela, mas não cripto
 
 ## Pix de apoio
 
-A área Pix é destinada a contribuições voluntárias para apoiar o desenvolvimento do projeto. Informe sua chave na própria página e use **Salvar chave Pix**; ela fica armazenada localmente no navegador. Não é necessário contribuir para usar o Orçameintor.
-
-## Publicação no GitHub Pages
-
-Em **Settings → Pages**, configure a publicação pela branch `main`, pasta `/ (root)`. O `index.html` é o ponto de entrada do site.
+A área Pix é destinada a contribuições voluntárias para apoiar o desenvolvimento do projeto, ela fica armazenada localmente no navegador. Não é necessário contribuir para usar o Orçameintor.
 
 ## Tecnologias
 
